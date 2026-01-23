@@ -40,5 +40,3 @@ if __name__ == "__main__":
     
     with open("raw_timetables.json", "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
-        
-    print(f"Extracted {len(data)} timetables to raw_timetables.json")
